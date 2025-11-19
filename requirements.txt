@@ -1,4 +1,7 @@
 transformers==4.46.3
 torch
-gradio==4.44.0
+gradio==5.49.1
 Pillow==10.2.0
+tensorflow
+tensorflow-hub
+numpy
